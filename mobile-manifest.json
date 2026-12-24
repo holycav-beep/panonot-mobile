@@ -1,0 +1,18 @@
+{
+  "name": "PanoNot Mobil Kalem",
+  "short_name": "PanoNot",
+  "description": "Bilgisayarınızla yerel Wi-Fi üzerinden anında senkronize olan kalem ve hızlı not defteri",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#18181b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
